@@ -13,7 +13,6 @@ export const company = {
 
   heroImage: "/images/projects/dan-dung/02.webp",
   logoImage: "/images/brand/logo-kien-hoa.jpg",
-  profilePdf: "/documents/ho-so-nang-luc-kien-hoa.pdf",
   projectCategories: [{"id": "canh-quan", "title": "Cảnh quan hoa xuân"}, {"id": "dan-dung", "title": "Công trình dân dụng"}, {"id": "noi-that", "title": "Nội thất"}],
   gallery: [
   {
