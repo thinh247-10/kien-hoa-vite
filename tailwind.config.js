@@ -2,7 +2,7 @@
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: { extend: {
-    colors: { mint: '#BBDEA4', olive: '#9BBA74', terracotta: '#E58E61', red: '#A20409', ink: '#283022' },
+    colors: { primary: '#4B6142', sage: '#E7EDDF', accent: '#E58E61', paper: '#FFFFFF', ink: '#293527' },
     fontFamily: { display: ['Barlow Condensed', 'sans-serif'], body: ['Be Vietnam Pro', 'sans-serif'] },
   } },
   plugins: [],

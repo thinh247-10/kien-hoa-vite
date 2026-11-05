@@ -53,4 +53,13 @@ Do hồ sơ doanh nghiệp cung cấp chưa liệt kê chi tiết ngành nghề,
 
 ## Deploy Vercel
 
-Push project lên GitHub và import vào Vercel. Framework preset chọn `Vite`; Build Command `npm run build`; Output Directory `dist`.
+Push project lên GitHub và import vào Vercel. Framework preset chọn `Vite`; Build Command `npm run build`; Output Directory `dist`.## Giao di?n v? n?i dung
+
+Giao di?n theo h? s? n?ng l?c: xanh r?u ??m (#4B6142), xanh l? nh?t, cam ??t v? tr?ng. Kh?ng s? d?ng m?u #F0EBD6.
+
+- Logo: public/images/brand/logo-kien-hoa.jpg.
+- H? s? PDF g?c (11 trang): public/documents/ho-so-nang-luc-kien-hoa.pdf.
+- ?nh b?a ???c xu?t tr?c ti?p t? trang ??u PDF.
+- 18 ?nh thi?t k? WebP: 5 c?nh quan hoa xu?n, 4 c?ng tr?nh d?n d?ng, 9 n?i th?t.
+- Danh m?c c? b? l?c, xem ?nh l?n, ?i?u h??ng b?ng ph?m m?i t?n v? ??ng b?ng Escape.
+- Th?ng tin doanh nghi?p, d?ch v? v? danh m?c ?nh n?m trong src/data/company.ts.
