@@ -1,7 +1,7 @@
 ﻿import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { company } from '../data/company';
 import { useEffect, useRef, useState } from 'react';
-const links = [['about', 'Giới thiệu'], ['services', 'Lĩnh vực'], ['profile', 'Hồ sơ'], ['gallery', 'Hình ảnh'], ['contact', 'Liên hệ']] as const;
+const links = [['about', 'Giới thiệu'], ['team', 'Nhân sự'], ['gallery', 'Dự án'], ['activities', 'Hoạt động'], ['contact', 'Liên hệ']] as const;
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
@@ -23,7 +23,7 @@ export default function Navbar() {
     <nav className="container nav-inner" aria-label="Điều hướng chính">
       <a href="#home" className="brand" onClick={() => setOpen(false)} aria-label="Kiến Hoa — Trang chủ">
         <img className="brand-logo" src={company.logoImage} alt="" width="48" height="48" />
-        <span><span className="brand-name">KIẾN HOA</span><span className="brand-subtitle">DỊCH VỤ & XÂY DỰNG</span></span>
+        
       </a>
       <button ref={toggle} className="menu-toggle" onClick={() => setOpen(!open)} aria-label={open ? 'Đóng menu' : 'Mở menu'} aria-expanded={open} aria-controls="main-navigation">{open ? <X /> : <Menu />}</button>
       <div id="main-navigation" className={`nav-links ${open ? 'is-open' : ''}`}>

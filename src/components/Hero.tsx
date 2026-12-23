@@ -1,15 +1,13 @@
-﻿import { ArrowDown, ArrowUpRight, FileText } from 'lucide-react';
+﻿import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { company } from '../data/company';
 export default function Hero() {
-  return <section id="home" className="hero container">
-    <div className="hero-topline"><p className="eyebrow">Kiến trúc · Nội thất · Cảnh quan</p><span className="location-label"><span className="status-dot" /> Tây Ninh, Việt Nam</span></div>
-    <div className="hero-layout"><div>
-      <p className="section-kicker">Công ty TNHH DV&XD Kiến Hoa</p>
-      <h1 className="hero-title">KIẾN TẠO<br /><span>GIÁ TRỊ.</span></h1>
-      <p className="hero-tagline">Từ ý tưởng đến không gian sống.</p>
-      <p className="hero-description">Thiết kế công trình dân dụng, nội thất và cảnh quan. Khám phá những không gian được Kiến Hoa gửi gắm tâm huyết trong từng đường nét.</p>
-      <div className="hero-actions"><a href="#gallery" className="btn-primary">Khám phá dự án <ArrowUpRight size={17} /></a><a href="#profile" className="btn-secondary"><FileText size={17} /> Hồ sơ năng lực</a></div>
-    </div><div className="hero-visual"><img className="hero-photo" src={company.heroImage} alt="Phối cảnh thiết kế công trình dân dụng Kiến Hoa" fetchPriority="high" /><div className="hero-photo-caption"><span>KIẾN HOA / THIẾT KẾ CÔNG TRÌNH</span><ArrowUpRight size={22} /></div><div className="hero-vertical-label">ARCHITECTURE & CONSTRUCTION</div></div></div>
-    <div className="hero-bottom"><span>Kiến trúc hài hòa · Không gian kết nối</span><a href="#about">Tìm hiểu Kiến Hoa <ArrowDown size={14} /></a></div>
+  return <section id="home" className="hero">
+    <div className="container cover-content"><p className="cover-kicker">COMPANY PROFILE</p>
+      <h1>HỒ SƠ<br />NĂNG LỰC</h1><div className="gold-rule" />
+      <p className="cover-company">{company.name}</p>
+      <div className="cover-fields">{['Quy hoạch', 'Cảnh quan', 'Kiến trúc', 'Giao thông', 'Hạ tầng kỹ thuật'].map(label => <a href="#activities" key={label}>{label}</a>)}</div>
+      <div className="hero-actions"><a href="#gallery" className="btn-primary">Dự án tiêu biểu <ArrowUpRight size={17} /></a><a href="#about" className="btn-secondary">Giới thiệu công ty <ArrowDown size={17} /></a></div>
+    </div>
+    <div className="cover-bottom"><div className="container"><div><a href={`tel:${company.phone}`}>Hotline: {company.phoneDisplay}</a><p><a href="mailto:Kienhoacons@gmail.com">Kienhoacons@gmail.com</a> · kienhoacons.com.vn</p></div><span>2026</span></div></div>
   </section>;
 }

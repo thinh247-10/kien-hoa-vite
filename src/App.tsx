@@ -4,10 +4,10 @@ import About from './components/About';
 import Services from './components/Services';
 import Profile from './components/Profile';
 import Gallery from './components/Gallery';
-import Identity from './components/Identity';
+import Team from './components/Team';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 export default function App() {
-  return <div className="site-shell"><Navbar /><main><Hero /><About /><Services /><Profile /><Gallery /><Identity /><Contact /></main><Footer /></div>;
+  return <div className="site-shell"><Navbar /><main><Hero /><About /><Team /><Gallery /><Services /><Profile /><Contact /></main><Footer /></div>;
 }

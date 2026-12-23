@@ -1,5 +1,5 @@
 export const company = {
-  name: 'CÔNG TY TNHH DV&XD KIẾN HOA',
+  name: 'CÔNG TY TNHH DỊCH VỤ & XÂY DỰNG KIẾN HOA',
   shortName: 'KIẾN HOA',
   businessId: '1102139274',
   registeredAt: '29/12/2025',
@@ -12,170 +12,88 @@ export const company = {
   taxAuthority: 'THUẾ CƠ SỞ 1 TỈNH TÂY NINH',
 
   heroImage: "/images/projects/dan-dung/02.webp",
-  logoImage: "/images/brand/logo-kien-hoa.jpg",
-  projectCategories: [{"id": "canh-quan", "title": "Cảnh quan hoa xuân"}, {"id": "dan-dung", "title": "Công trình dân dụng"}, {"id": "noi-that", "title": "Nội thất"}],
+  logoImage: "/images/reference/image1.webp",
+  projectCategories: [{"id": "cong-nghiep", "title": "Công nghiệp"}, {"id": "dan-dung", "title": "Dân dụng"}, {"id": "noi-that", "title": "Nội thất"}, {"id": "giao-thong", "title": "Giao thông"}, {"id": "ha-tang", "title": "Hạ tầng kỹ thuật"}, {"id": "canh-quan", "title": "Cảnh quan"}],
   gallery: [
   {
-    "src": "/images/projects/canh-quan/01.webp",
-    "label": "Cảnh quan hoa xuân — Góc nhìn 01",
-    "alt": "Cảnh quan hoa xuân — Góc nhìn 01 | Thiết kế Kiến Hoa",
-    "category": "canh-quan",
-    "categoryLabel": "Cảnh quan hoa xuân",
-    "width": 1672,
-    "height": 941
+    "src": "/images/reference/image14.webp",
+    "label": "Nhà máy sản xuất dầu nhờn ENZO",
+    "alt": "Nhà máy sản xuất dầu nhờn ENZO",
+    "category": "cong-nghiep",
+    "categoryLabel": "Công nghiệp",
+    "width": 250,
+    "height": 172,
+    "detail": "/images/reference/page-07.webp"
   },
   {
-    "src": "/images/projects/canh-quan/02.webp",
-    "label": "Cảnh quan hoa xuân — Góc nhìn 02",
-    "alt": "Cảnh quan hoa xuân — Góc nhìn 02 | Thiết kế Kiến Hoa",
-    "category": "canh-quan",
-    "categoryLabel": "Cảnh quan hoa xuân",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/canh-quan/03.webp",
-    "label": "Cảnh quan hoa xuân — Góc nhìn 03",
-    "alt": "Cảnh quan hoa xuân — Góc nhìn 03 | Thiết kế Kiến Hoa",
-    "category": "canh-quan",
-    "categoryLabel": "Cảnh quan hoa xuân",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/canh-quan/04.webp",
-    "label": "Cảnh quan hoa xuân — Góc nhìn 04",
-    "alt": "Cảnh quan hoa xuân — Góc nhìn 04 | Thiết kế Kiến Hoa",
-    "category": "canh-quan",
-    "categoryLabel": "Cảnh quan hoa xuân",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/canh-quan/05.webp",
-    "label": "Cảnh quan hoa xuân — Góc nhìn 05",
-    "alt": "Cảnh quan hoa xuân — Góc nhìn 05 | Thiết kế Kiến Hoa",
-    "category": "canh-quan",
-    "categoryLabel": "Cảnh quan hoa xuân",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/dan-dung/01.webp",
-    "label": "Công trình dân dụng — Góc nhìn 01",
-    "alt": "Công trình dân dụng — Góc nhìn 01 | Thiết kế Kiến Hoa",
+    "src": "/images/reference/image15.webp",
+    "label": "Nhà ở biệt thự 2 tầng",
+    "alt": "Nhà ở biệt thự 2 tầng",
     "category": "dan-dung",
-    "categoryLabel": "Công trình dân dụng",
-    "width": 1672,
-    "height": 941
+    "categoryLabel": "Dân dụng",
+    "width": 250,
+    "height": 172,
+    "detail": "/images/reference/page-08.webp"
   },
   {
-    "src": "/images/projects/dan-dung/02.webp",
-    "label": "Công trình dân dụng — Góc nhìn 02",
-    "alt": "Công trình dân dụng — Góc nhìn 02 | Thiết kế Kiến Hoa",
-    "category": "dan-dung",
-    "categoryLabel": "Công trình dân dụng",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/dan-dung/03.webp",
-    "label": "Công trình dân dụng — Góc nhìn 03",
-    "alt": "Công trình dân dụng — Góc nhìn 03 | Thiết kế Kiến Hoa",
-    "category": "dan-dung",
-    "categoryLabel": "Công trình dân dụng",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/dan-dung/04.webp",
-    "label": "Mặt bằng công trình",
-    "alt": "Mặt bằng công trình | Thiết kế Kiến Hoa",
-    "category": "dan-dung",
-    "categoryLabel": "Công trình dân dụng",
-    "width": 642,
-    "height": 560
-  },
-  {
-    "src": "/images/projects/noi-that/01.webp",
-    "label": "Nội thất — Góc nhìn 01",
-    "alt": "Nội thất — Góc nhìn 01 | Thiết kế Kiến Hoa",
+    "src": "/images/reference/image16.webp",
+    "label": "Nội thất Quách Thùy Spa",
+    "alt": "Nội thất Quách Thùy Spa",
     "category": "noi-that",
     "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
+    "width": 250,
+    "height": 172,
+    "detail": "/images/reference/page-09.webp"
   },
   {
-    "src": "/images/projects/noi-that/02.webp",
-    "label": "Nội thất — Góc nhìn 02",
-    "alt": "Nội thất — Góc nhìn 02 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
+    "src": "/images/reference/image17.webp",
+    "label": "Cầu và đường giao thông ven kênh",
+    "alt": "Cầu và đường giao thông ven kênh",
+    "category": "giao-thong",
+    "categoryLabel": "Giao thông",
+    "width": 250,
+    "height": 172,
+    "detail": "/images/reference/page-10.webp"
   },
   {
-    "src": "/images/projects/noi-that/03.webp",
-    "label": "Nội thất — Góc nhìn 03",
-    "alt": "Nội thất — Góc nhìn 03 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
+    "src": "/images/reference/image18.webp",
+    "label": "Đường kết nối ĐT.816 với đường Vành đai 4 TP.HCM",
+    "alt": "Đường kết nối ĐT.816 với đường Vành đai 4 TP.HCM",
+    "category": "giao-thong",
+    "categoryLabel": "Giao thông",
+    "width": 250,
+    "height": 172,
+    "detail": "/images/reference/page-11.webp"
   },
   {
-    "src": "/images/projects/noi-that/04.webp",
-    "label": "Nội thất — Góc nhìn 04",
-    "alt": "Nội thất — Góc nhìn 04 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
+    "src": "/images/reference/image19.webp",
+    "label": "Bờ kè Rạch Kiến",
+    "alt": "Bờ kè Rạch Kiến",
+    "category": "giao-thong",
+    "categoryLabel": "Giao thông",
+    "width": 250,
+    "height": 172,
+    "detail": "/images/reference/page-12.webp"
   },
   {
-    "src": "/images/projects/noi-that/05.webp",
-    "label": "Nội thất — Góc nhìn 05",
-    "alt": "Nội thất — Góc nhìn 05 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
+    "src": "/images/reference/image20.webp",
+    "label": "Khu tái định cư xã Rạch Kiến",
+    "alt": "Khu tái định cư xã Rạch Kiến",
+    "category": "ha-tang",
+    "categoryLabel": "Hạ tầng kỹ thuật",
+    "width": 1138,
+    "height": 818,
+    "detail": "/images/reference/page-13.webp"
   },
   {
-    "src": "/images/projects/noi-that/06.webp",
-    "label": "Nội thất — Góc nhìn 06",
-    "alt": "Nội thất — Góc nhìn 06 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/noi-that/07.webp",
-    "label": "Nội thất — Góc nhìn 07",
-    "alt": "Nội thất — Góc nhìn 07 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/noi-that/08.webp",
-    "label": "Nội thất — Góc nhìn 08",
-    "alt": "Nội thất — Góc nhìn 08 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
-  },
-  {
-    "src": "/images/projects/noi-that/09.webp",
-    "label": "Nội thất — Góc nhìn 09",
-    "alt": "Nội thất — Góc nhìn 09 | Thiết kế Kiến Hoa",
-    "category": "noi-that",
-    "categoryLabel": "Nội thất",
-    "width": 1672,
-    "height": 941
+    "src": "/images/reference/image21.webp",
+    "label": "Chợ quê Mai Vàng – xã Tân Tây",
+    "alt": "Chợ quê Mai Vàng – xã Tân Tây",
+    "category": "canh-quan",
+    "categoryLabel": "Cảnh quan",
+    "width": 570,
+    "height": 300,
+    "detail": "/images/reference/page-14.webp"
   }
 ],
   services: [

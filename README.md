@@ -1,68 +1,46 @@
-# Kiến Hoa Website — React + TypeScript + Vite
+﻿# Kiến Hoa — React + TypeScript + Vite
 
-Website giới thiệu doanh nghiệp Kiến Hoa, sử dụng:
+## Mẫu thiết kế
 
-- React 18
-- TypeScript
-- Vite
-- Tailwind CSS
-- Lucide React
-- Framer Motion
+Website được chuyển thể từ file **HO SO NANG LUC - CONG TY TNHH DV&XD KIEN HOA (1).pptx**, gồm 18 trang, do người dùng cung cấp ngày 23/12/2026.
 
-## Giao diện
+- Font: Arial.
+- Xanh chính: #00682E; xanh đậm: #00391B.
+- Vàng: #B8892E; chữ vàng trên nền sáng: #8A6516.
+- Nền trắng và #F2F6F1; chữ #1D2A22; đường viền #DFE5DF.
+- Trang mở đầu theo bìa hồ sơ: tiêu đề xanh, đường kẻ vàng, các nhãn lĩnh vực và dải chân xanh đậm.
+- Menu theo yêu cầu khách hàng: Giới thiệu – Nhân sự – Dự án – Hoạt động – Liên hệ.
+- Bố cục điều chỉnh cho màn hình web; không phải bản chụp nguyên trang làm website.
 
-- Xanh nhạt `#BBDEA4`: nền chính.
-- Olive `#9BBA74`: các khối giới thiệu và liên hệ.
-- Cam đất `#E58E61`: điểm nhấn và hình minh họa.
-- Đỏ đậm `#A20409`: tiêu đề, nút, hồ sơ pháp lý và chân trang.
-- Chữ nội dung dùng màu mực tối để đảm bảo độ tương phản.
+## Nội dung và tài sản
 
-Giao diện có bố cục responsive, menu di động và minh họa kiến trúc SVG. Ảnh công trình chưa có được ghi rõ là hình minh họa; thông tin pháp lý và liên hệ nằm trong `src/data/company.ts`.
+- Giới thiệu: thư ngỏ, thông tin công ty và giá trị cốt lõi, trang 2–3.
+- Nhân sự: 5 nhân sự và ảnh gốc từ trang 5. Không tổng hợp hạng chứng chỉ vì trang 5 và trang 17 có thông tin hạng giám sát giao thông khác nhau.
+- Dự án: 8 dự án tại trang 6; nhấp mở trang chi tiết tương ứng từ trang 7–14.
+- Hoạt động: 5 lĩnh vực từ trang 4 và quy trình 5 bước từ trang 15. Hồ sơ không có mục tin tức/sự kiện riêng.
+- Liên hệ: thông tin từ trang 18.
+- Logo, ảnh và 18 trang hồ sơ xuất từ PowerPoint nằm trong public/images/reference.
+- Trình xem hồ sơ giữ tính năng cuộn, chọn trang và phóng to. Không có nút tải PowerPoint.
+- Không dùng hình minh họa tự tạo hoặc ảnh từ nguồn bên ngoài.
 
-## Chạy local
+## Chạy và build
 
-```bash
 npm install
 npm run dev
-```
-
-Build production:
-
-```bash
 npm run build
-```
 
-## Thêm ảnh
+Vite tạo bản production trong dist. Bản xem trước mặc định: http://localhost:5173.
 
-1. Chép ảnh vào `public/images/`.
-2. Mở `src/data/company.ts`.
-3. Điền đường dẫn tại `heroImage`, `logoImage` và `gallery`.
+## Vị trí chỉnh sửa
 
-Ví dụ:
+- src/index.css: màu, kiểu chữ và bố cục responsive.
+- src/components/Navbar.tsx: menu.
+- src/components/About.tsx: giới thiệu.
+- src/components/Team.tsx: nhân sự.
+- src/data/company.ts: thông tin công ty và danh sách dự án.
+- src/components/Services.tsx: lĩnh vực và quy trình hoạt động.
+- src/data/profilePages.json: danh sách 18 trang hồ sơ.
 
-```ts
-heroImage: '/images/hero.jpg',
-logoImage: '/images/logo-kien-hoa.png',
-```
+## Kiểm tra
 
-Khi có đường dẫn ảnh, ảnh thật sẽ thay thế hình minh họa tương ứng.
-
-## Chỉnh dịch vụ
-
-Do hồ sơ doanh nghiệp cung cấp chưa liệt kê chi tiết ngành nghề, mục `services` trong `src/data/company.ts` đang là placeholder. Thay nội dung ở đó bằng dịch vụ thực tế.
-
-## Deploy Vercel
-
-Push project lên GitHub và import vào Vercel. Framework preset chọn `Vite`; Build Command `npm run build`; Output Directory `dist`.## Giao di?n v? n?i dung
-
-Giao di?n theo h? s? n?ng l?c: xanh r?u ??m (#4B6142), xanh l? nh?t, cam ??t v? tr?ng. Kh?ng s? d?ng m?u #F0EBD6.
-
-- Logo: public/images/brand/logo-kien-hoa.jpg.
-- ?nh b?a ???c xu?t tr?c ti?p t? trang ??u PDF.
-- 18 ?nh thi?t k? WebP: 5 c?nh quan hoa xu?n, 4 c?ng tr?nh d?n d?ng, 9 n?i th?t.
-- Danh m?c c? b? l?c, xem ?nh l?n, ?i?u h??ng b?ng ph?m m?i t?n v? ??ng b?ng Escape.
-- Th?ng tin doanh nghi?p, d?ch v? v? danh m?c ?nh n?m trong src/data/company.ts.
-
-## Ho so nang luc: xem truc tuyen
-
-Ho so duoc hien thi bang 11 anh WebP trong public/images/profile, voi chon trang va phong to. Ban PDF goc khong nam trong public hoac ban build. Khong co nut tai file. Day khong phai DRM: nguoi xem van co the luu anh/chup man hinh. Ban PDF tung duoc phat hanh van co the con trong lich su Git hoac cache cu.
+Đã chạy thành công TypeScript và Vite production build; kiểm tra 5 đích menu, 8 dự án, 18 trang và đường dẫn tài sản. Chưa kiểm tra giao diện tương tác trực tiếp trên Chrome vì công cụ không được cấp quyền truy cập trình duyệt trong phiên làm việc.

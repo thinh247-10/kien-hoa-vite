@@ -1,57 +1,92 @@
 [
   {
-    "src": "/images/profile/page-01.webp",
-    "width": 1191,
-    "height": 1684
+    "src": "/images/reference/page-01.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-02.webp",
-    "width": 1184,
-    "height": 1694
+    "src": "/images/reference/page-02.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-03.webp",
-    "width": 1184,
-    "height": 1692
+    "src": "/images/reference/page-03.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-04.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-04.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-05.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-05.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-06.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-06.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-07.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-07.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-08.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-08.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-09.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-09.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-10.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-10.webp",
+    "width": 1000,
+    "height": 1414
   },
   {
-    "src": "/images/profile/page-11.webp",
-    "width": 1684,
-    "height": 1191
+    "src": "/images/reference/page-11.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-12.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-13.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-14.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-15.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-16.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-17.webp",
+    "width": 1000,
+    "height": 1414
+  },
+  {
+    "src": "/images/reference/page-18.webp",
+    "width": 1000,
+    "height": 1414
   }
 ]
